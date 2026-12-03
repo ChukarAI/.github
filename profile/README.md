@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ChukarAI/.github/main/profile/chukar-banner.jpg" alt="Chukar AI — Stop hiding your head in the snow and face the facts." width="100%">
+  <img src="https://raw.githubusercontent.com/ChukarAI/.github/main/profile/chukar-banner.webp" alt="Chukar AI — Stop hiding your head in the snow and face the facts." width="100%">
 </p>
 
 <h1 align="center">Chukar AI</h1>
