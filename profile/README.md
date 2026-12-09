@@ -28,7 +28,7 @@ Modern AI tooling often hides behind cloud lock-in, bloated runtimes, and satura
 | **[Vibe Assembly](https://github.com/ChukarAI/Vibe_Assembly)** | Workspace | Pure-Rust multi-agent coding workspace with hash-anchored patches, `.ai/` contracts, and deterministic judge gates—designed to get reliable output even from small/free models. | Public |
 | **[Vibe Router](https://github.com/ChukarAI/Vibe_Router)** | Gateway | ~9 MB single-binary Rust LLM gateway (OpenAI & Anthropic `/v1/messages`) with failover combos, key rotation, local node discovery, and MCP support. | Public |
 | **[Vibe Local & Grid](https://github.com/ChukarAI/Vibe_Local)** | Inference | Zero-cloud GGUF manager, hardware-aware MoE-vs-Dense recommender, Android Pocket Worker, and Wi-Fi distributed MoE sharding. | Public |
-| **[Qwen Hybrid JAX/XLA](https://github.com/ChukarAI/qwen3.8-27b-jax-tpu)** | TPU Engine | Pure-JAX/XLA inference engine streaming Safetensors directly to Google Cloud TPU (`v5e` parity-verified) for the Qwen3.5 / 3.6 / 3.8 Dense family (`0.8B–27B`). | Public (`v1.1.0`) |
+| **[Qwen Hybrid JAX/XLA](https://github.com/ChukarAI/qwen3.8-27b-jax-tpu)** | TPU Engine | Pure-JAX/XLA inference engine streaming Safetensors directly to Google Cloud TPU (`v5e` parity-verified) for the Qwen3.5 / 3.8 Dense family (`0.8B–27B`). | Public (`v1.1.0`) |
 | **[Vibe Radar](https://github.com/ChukarAI/Vibe_Radar)** | Live Service | Automated 3-hour discovery & live verification of free-tier LLM endpoints—feeds `Vibe Router` automatically alongside public web/Telegram/X alerts. | Public |
 | **Vibe Bench** | Leaderboard | Deterministic, anti-contamination quantization collapse (`KLD`, `Top-1%`, `<think>` stability) & reasoning effort leaderboard for local GGUFs. | Pre-Release (`v1.2`) |
 
