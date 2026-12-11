@@ -31,6 +31,8 @@ Modern AI tooling often hides behind cloud lock-in, bloated runtimes, and satura
 | **[Qwen Hybrid JAX/XLA](https://github.com/ChukarAI/qwen3.8-27b-jax-tpu)** | TPU Engine | Pure-JAX/XLA inference engine streaming Safetensors directly to Google Cloud TPU (`v5e` parity-verified) for the Qwen3.5 / 3.8 Dense family (`0.8B–27B`). | Public (`v1.1.0`) |
 | **[Vibe Radar](https://github.com/ChukarAI/Vibe_Radar)** | Live Service | Automated 3-hour discovery & live verification of free-tier LLM endpoints—feeds `Vibe Router` automatically alongside public web/Telegram/X alerts. | Public |
 | **Vibe Bench** | Leaderboard | Deterministic, anti-contamination quantization collapse (`KLD`, `Top-1%`, `<think>` stability) & reasoning effort leaderboard for local GGUFs. | Pre-Release (`v1.2`) |
+| **[SDT](https://github.com/ChukarAI/SDT)** | Quantization | Surgical Dual-Ternary PTQ (multiplier-free, surgical T2 placement) with lightweight recovery (SDT+) — Phase-1 results on Qwen3-1.7B. | Public |
+| **[BitNet](https://github.com/ChukarAI/BitNet)** | Engine (fork) | Fork of [microsoft/BitNet](https://github.com/microsoft/BitNet) — 1-bit LLM inference framework, adapted for SDT+ recovery. | Public (fork) |
 
 ---
 
